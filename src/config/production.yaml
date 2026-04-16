@@ -1,0 +1,19 @@
+ics:
+  url: 'http://192.168.146.80:8080'
+
+
+api:
+  url: 'http://172.19.112.14:22332'
+
+
+image:
+  deleteImg : 'https://kolonchat.metahub.co.kr/deleteimage.png'
+
+
+chatbot:
+  commonBlock : '209'
+  offtimeBlock : '213'  
+  systemerror: '215'
+
+ta:
+  url: 'http://172.19.112.102:8041'    
